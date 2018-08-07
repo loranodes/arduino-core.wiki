@@ -30,6 +30,6 @@ uint8_t payloadLength = 5;
 uint8_t buffer[MAXPAYLOAD];
 uint8_t len = generatePacket(payload, payloadLength, DevAddr, NwkSKey, AppSKey, buffer);
 ```
-This Code encodes the data in payload into a LoRa packet which is then stored in buffer. The length of the LoRa packet to be sent is stored in 'len'.
+This code encodes the data in payload into a LoRa packet which is then stored in 'buffer'. The length of the LoRa packet to be sent is stored in 'len'. This packet can then be sent using the LoRa library.
 
 ***
