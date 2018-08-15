@@ -10,8 +10,8 @@ If the micro were to hang on code execution the timer would eventually time-out 
 The second is that it also drastically reduces power consumption.
 The idle consumption of each individual component is irrelevant due to these componants not having power when in sleep.
 
-For more information on the boards power consumption please see the page on power:
-[Power](https://github.com/loranodes/arduino-core/wiki/Power)
+For more information on the boards power consumption please see the page on 
+[Power](https://github.com/loranodes/arduino-core/wiki/Power).
 
 On the Micronode 
 
