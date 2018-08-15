@@ -13,7 +13,10 @@ The idle consumption of each individual component is irrelevant due to these com
 For more information on the boards power consumption please see the page on 
 [Power](https://github.com/loranodes/arduino-core/wiki/Power).
 
-On the Micronode 
+On the Micronode the done line is connected to digital pin 2.
+When the micro-controller drives this done line high the TPL5111 will cut the power to the system.
+The power will be restored after the interval has passed.
+For information on the resistors to set this interval see page 13 on the [TPL5111 datasheet](http://www.ti.com/lit/ds/symlink/tpl5111.pdf).
 
 ### ATSAMD21G18 micro processor
 
