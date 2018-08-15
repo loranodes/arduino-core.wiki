@@ -11,7 +11,7 @@ The second is that it also drastically reduces power consumption.
 The idle consumption of each individual component is irrelevant due to these componants not having power when in sleep.
 
 For more information on the boards power consumption please see the page on power:
-[Power][https://github.com/loranodes/arduino-core/wiki/Power]
+[Power](https://github.com/loranodes/arduino-core/wiki/Power)
 
 On the Micronode 
 
