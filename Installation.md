@@ -1,1 +1,32 @@
+To install all the libraries for the microNode and the board files to be able to upload to the board.
+Just follow these instructions.
+
+First make sure the latest version of the Arduino IDE is installed.
+For this guide I was using 1.8.5 .
+
+Open the IDE and go to File -> preferences.
+A dialog box the same as below should popup.
+
 [[/images/install/preferences.png|Preferences]]
+
+To add the board files an aditional board manager URL needs to be added.
+The list of URL's are comma seperated.
+To get the board to work the two following URL's need to be added.
+
+```
+https://raw.githubusercontent.com/loranodes/arduino-core/master/package_loranodes_index.json
+https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
+```
+
+Once the URL's have been added press OK and close this window.
+Then go to Tools -> Board -> Board Manager.
+This should open another popup board manager window as shown below:
+
+[[/images/install/board_install.png|Board install manager]]
+
+Search for and install these 2 boards.
+
+```
+LoRaNodes M0 Boards
+Adafruit SAMD boards
+```
