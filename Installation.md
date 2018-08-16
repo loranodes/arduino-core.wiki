@@ -30,3 +30,12 @@ Search for and install these 2 boards.
 LoRaNodes M0 Boards
 Adafruit SAMD boards
 ```
+Once these have been installed close the board manager. Then go to Tools -> Boards and select the microNode board. 
+
+[[/images/install/boards.png | Board file selector]]
+
+This process also installs all the libraries for the hardware, the examples for these libraries are found under File -> examples.
+
+[[/images/install/examples.png | File examples]]
+
+And sketch can now be installed in the same manor as any other Arduino board. Just make sure you select the correct board and the Port which the board is connected to. 
