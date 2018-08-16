@@ -1,1 +1,1 @@
-#TODO Guide on how to install the board files
+[[/images/install/preferences.png|Preferences]]
