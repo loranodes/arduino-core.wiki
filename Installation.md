@@ -38,4 +38,6 @@ This process also installs all the libraries for the hardware, the examples for 
 
 [[/images/install/examples.png | File examples]]
 
-And sketch can now be installed in the same manor as any other Arduino board. Just make sure you select the correct board and the Port which the board is connected to. 
+For reference pages on how to use the libraries see the rest of this Wiki.
+
+Any sketch can now be compiled and uploaded in the same manor as any other Arduino board. Just make sure you select the correct board and the Port which the board is connected to. 
