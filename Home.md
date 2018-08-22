@@ -18,3 +18,4 @@ These pages contain all the information about the low power wireless LoRa node f
 - [RTC](https://github.com/loranodes/arduino-core/wiki/RTC)
 - [Soil Moisture Sensor](https://github.com/loranodes/arduino-core/wiki/Soil-Moisture)
 - [System Functions](https://github.com/loranodes/arduino-core/wiki/System)
+- [E-Paper Display](https://github.com/loranodes/arduino-core/wiki/E-Paper)
