@@ -9,5 +9,3 @@ This library contains functions to read system parameters.
 uint16_t readVCC();
 ```
 Returns the current voltage supplied to the micronode in mV.
-
-***
