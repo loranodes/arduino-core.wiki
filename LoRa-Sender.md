@@ -2,4 +2,4 @@ To send the LoRa packet the best solution is to use the arduino library found at
 
 https://github.com/sandeepmistry/arduino-LoRa
 
-##TODO add an example of how to use this library
+For an example of how to use this library with the packet encoder library, see the "transmission_test" example included with the packet encoder library.
