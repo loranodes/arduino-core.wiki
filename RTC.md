@@ -56,6 +56,7 @@ time.begin();
 Time t;
 time.get_time(&t);
 ```
+The struct t now contains the current date time information.
 
 ***
 
@@ -71,6 +72,5 @@ void set_time(Time new_time);
 - new_time = A time struct containing the current time set by the user
 
 ##### Example
-```c++
-
-```
+There is an example with the library called "Set_time".
+This allows the user to send the time over serial to the node and it will set the time in the RTC. See the example for for details
