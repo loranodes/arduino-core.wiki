@@ -37,12 +37,12 @@ For a guide on a library to store and retrieve data please see the [FRAM library
 
 ## Low power coin cell powered RTC
 
-### RGB led for debugging
+## HopeRF RFM96 long range LoRa radio
+
+## RGB led for debugging
 There is a RGB LED on the node that can be very useful for debugging.
 The LED can be set to different colours to indicate the current state of the module.
 
 The pins of the RGB LED are connected to pins 11,12 and 13 for RGB respectively.
 
 For library to easily set the colour of the LED please see the [RGB LED Library](https://github.com/loranodes/arduino-core/wiki/LED)
-
-## HopeRF RFM96 long range LoRa radio
