@@ -50,6 +50,8 @@ This radio uses LoRa which allows for long range communication.
 If the data being sent is encoded into the correct format for a LoRaWan packet, the data can be picked up and processed by the things network.
 This gives a large network of receivers for the data produced by the node.
 
+For information on a library to encode data into a LoRaWan packet please see the [LoRa Packet library](https://github.com/loranodes/arduino-core/wiki/LoRa-Packet) and for information on transmitting this data packet see the [LoRa Sender](https://github.com/loranodes/arduino-core/wiki/LoRa-Packet)
+
 ## RGB led for debugging
 There is a RGB LED on the node that can be very useful for debugging.
 The LED can be set to different colours to indicate the current state of the module.
