@@ -1,1 +1,3 @@
-##TODO Add info on power usage
+## Board Startup
+
+[[/images/power/startup.bmp|Graph of startup current]]
