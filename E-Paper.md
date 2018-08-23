@@ -27,4 +27,12 @@ The below example shows the required libraries and the pin connections for micro
 
 GxIO_Class io(SPI, /*CS=*/ 3, /*DC=*/ 4, /*RST=*/ 5);
 GxEPD_Class display(io, /*RST=*/ 5, /*BUSY=*/ 6);
+
+void setup(){
+    display.init();
+}
+
+void loop(){
+
+}
 ```
