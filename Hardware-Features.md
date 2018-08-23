@@ -23,7 +23,7 @@ For information on the resistors to set this interval see page 13 on the [TPL511
 This ARM based micro-controller is the same one that is found on the new Arduino Zero.
 Choosing this micro allowed us to make it fully compatible with existing arduino libraries and for it to be programmable via the existing Arduino IDE. 
 
-##TODO add more info about why this chip was choosen
+This chip comes with a low of features plus low power sleep modes to save power.
 
 ## Low power Non-volatile FRAM storage
 As the node would be power cycled between each reading some non-volatile storage would be required.
@@ -37,9 +37,18 @@ For a guide on a library to store and retrieve data please see the [FRAM library
 
 ## Low power coin cell powered RTC
 
+The RTC allows for more advanced timing and waking.
+The alarm interrupt output on the RTC is connected to the micro controller.
+The RTC can be used to wake up the micro when it is in deep sleep modes.
 
+Multiple sensor readings can be stored up with timestamps and then transmitted as one data packet.
+Reducing the number of transmissions saves a lot of power.
 
 ## HopeRF RFM96 long range LoRa radio
+
+This radio uses LoRa which allows for long range communication.
+If the data being sent is encoded into the correct format for a LoRaWan packet, the data can be picked up and processed by the things network.
+This gives a large network of receivers for the data produced by the node.
 
 ## RGB led for debugging
 There is a RGB LED on the node that can be very useful for debugging.
