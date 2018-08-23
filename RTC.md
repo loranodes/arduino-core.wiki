@@ -6,6 +6,9 @@ This library is used to communicate with the PCF2123 RTC. It can be used to set 
 #include <PCF2123.h>
 ```
 
+More features need to be added to this library in order to access the more advanced features of this RTC.
+Features like the Alarm function with interrupt output.
+
 ***
 
 ### Time struct
