@@ -12,6 +12,7 @@ Once this code has executed the chip does a soft reset where it then loads into 
 
 ### Reducing power consumption.
 
+##### Programming options
 If you are willing to write the program in a program like Atmel Studio without the ease of the Arduino library ecosystem.
 And to also upload to the chip over the SWD programming header, power and time can be saved.
 Programming via SWD does not require the chip to have a bootloader.
